@@ -100,4 +100,3 @@ Developed by **Andrés Jiménez** — CFO at Intezia C.A., Business Economist (U
 
 This project is part of a broader effort to build a fully structured financial system for Intezia, replacing manual spreadsheet workflows with a normalized, automated database — eventually connected to a Looker Studio reporting layer.
 
-[![GitHub](https://img.shields.io/badge/GitHub-andreshjp-181717?style=flat&logo=github)](https://github.com/andreshjp)
